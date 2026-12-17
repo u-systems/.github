@@ -2,7 +2,7 @@
 
 ## Our Philosophy
 
-At **µSystems**, security is built into the architecture from first principles — strictly enforced in pure Assembly, C11, and Ring 0 kernel space. However, no software is immune to vulnerabilities or unforeseen side effects.
+At **µSystems**, security is built into the architecture from first principles. However, no software is immune to vulnerabilities or unforeseen side effects.
 
 We take all security disclosures extremely seriously. As a core rule of our **Open Source, Closed Contribution** model, external code contributions are not accepted, but **reproducible security research and vulnerability reports are highly encouraged and rewarded with public attribution.**
 
